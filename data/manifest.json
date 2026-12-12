@@ -1,0 +1,102 @@
+{
+  "version": "20261212T085219Z",
+  "generated_at": "2026-12-12T08:52:19.026198Z",
+  "sources": {
+    "nfl_scoreboard": {
+      "status": "ok",
+      "updated_at": "2026-12-12T08:48:44.569956+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "college_scoreboard": {
+      "status": "ok",
+      "updated_at": "2026-12-12T08:48:45.025730+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "nfl_schedule": {
+      "status": "ok",
+      "updated_at": "2026-12-12T08:48:44.569956+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "college_schedule": {
+      "status": "ok",
+      "updated_at": "2026-12-12T08:48:45.025730+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "nws_forecast": {
+      "status": "ok",
+      "updated_at": "2026-12-11T21:07:32+00:00",
+      "age_seconds": 42194,
+      "age_minutes": 703.2333333333333,
+      "freshness_limit_minutes": 720,
+      "venues_considered": 17,
+      "venue_status": {
+        "ok": 17,
+        "degraded": 0,
+        "stale": 0,
+        "error": 0
+      },
+      "message": "NWS probabilityOfThunder regional proxy; not venue-radius observations. Venue results: 17 current, 0 empty, 0 stale, 0 errors."
+    },
+    "nws_alerts": {
+      "status": "ok",
+      "updated_at": "2026-12-12T08:48:46.108261+00:00",
+      "url": "https://api.weather.gov/alerts/active?event=Severe+Thunderstorm+Warning",
+      "venues_checked": 158,
+      "venue_alert_matches": 0,
+      "venues_with_active_warnings": 0,
+      "message": "Official NWS severe thunderstorm warning feed; polygons matched to venues"
+    },
+    "mrms_lightning": {
+      "status": "not_requested",
+      "updated_at": null
+    },
+    "mrms_storm_motion": {
+      "status": "not_requested",
+      "updated_at": null
+    },
+    "href_calibrated_thunder": {
+      "status": "partial",
+      "updated_at": "2026-12-12T06:00:00+00:00",
+      "product": "REFSCT",
+      "retrieved_at": "2026-12-12T08:52:19.026180+00:00",
+      "age_seconds": 10339,
+      "age_minutes": 172.31666666666666,
+      "freshness_limit_minutes": 1080,
+      "venues_considered": 16,
+      "venue_coverage": {
+        "covered": 8,
+        "partial": 3,
+        "no_coverage": 5
+      },
+      "message": "SPC REFSCT calibrated one-hour regional thunder probability; grid probabilities do not represent venue policy outcomes."
+    },
+    "open_meteo_ifs_ensemble": {
+      "status": "ok",
+      "updated_at": "2026-12-12T08:52:19.021017+00:00",
+      "retrieved_at": "2026-12-12T08:52:19.026157+00:00",
+      "age_seconds": 0,
+      "age_minutes": 0.0,
+      "freshness_limit_minutes": 360,
+      "venues_considered": 5,
+      "venues_with_data": 5,
+      "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=28.6080&longitude=-81.1930&models=ecmwf_ifs025_ensemble&hourly=weather_code&forecast_days=15&timezone=GMT",
+      "message": "Global ECMWF IFS ensemble weather-code conditions only; approximately 25 km grid; 3-hour steps through 144 hours, 6-hour steps afterward. This field cannot estimate thunderstorms, venue delay odds, or observed storm motion."
+    },
+    "hrrr": {
+      "status": "ok",
+      "updated_at": "2026-12-12T06:00:00+00:00",
+      "retrieved_at": "2026-12-12T08:52:19.026195+00:00",
+      "age_seconds": 10339,
+      "age_minutes": 172.31666666666666,
+      "freshness_limit_minutes": 720,
+      "games_considered": 12,
+      "games_with_data": 12,
+      "message": "HRRR nearest-grid reflectivity, rain rate, CAPE and wind; supporting context only."
+    },
+    "glm": {
+      "status": "not_requested",
+      "updated_at": null
+    }
+  },
+  "game_index_url": "games/index.json"
+}
