@@ -1,0 +1,2084 @@
+{
+  "generated_at": "2026-12-19T14:29:58.605815Z",
+  "model_version": "engineering-baseline-0.2.4",
+  "game": {
+    "game_id": "nfl_2026_401873126",
+    "league": "NFL",
+    "season": 2026,
+    "home_team": "Buffalo Bills",
+    "away_team": "Chicago Bears",
+    "venue_id": "venue_highmark_stadium",
+    "venue_name": "Highmark Stadium",
+    "venue_city": "Orchard Park",
+    "neutral_site": false,
+    "kickoff_utc": "2026-12-20T01:20:00Z",
+    "status": "scheduled",
+    "status_source": "ESPN public scoreboard; unofficial",
+    "official_delay_active": false,
+    "model_delay_active": false,
+    "delay_started_at": null,
+    "official_resume_at": null,
+    "delay_source_note": null,
+    "home_score": 0,
+    "away_score": 0,
+    "period": 0,
+    "clock": "0:00"
+  },
+  "venue": {
+    "venue_id": "venue_highmark_stadium",
+    "name": "Highmark Stadium",
+    "latitude": 42.7730556,
+    "longitude": -78.7922222,
+    "timezone": "America/New_York",
+    "roof_type": "outdoor",
+    "roof_weather_protection": false,
+    "policy_id": "venue_assumption_8mi_30min",
+    "league": "NFL",
+    "leagues": [
+      "NFL"
+    ],
+    "home_teams": [
+      "Buffalo Bills",
+      "BUF"
+    ],
+    "aliases": [
+      "Ralph Wilson Stadium",
+      "New Era Field",
+      "Highmark Stadium (old)",
+      "New Highmark Stadium"
+    ],
+    "source_url": "https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums",
+    "coordinate_source_url": "https://en.wikipedia.org/wiki/Highmark_Stadium",
+    "roof_source_url": "https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums",
+    "source_note": "Current Bills home venue is the 2026 Highmark Stadium, adjacent to the former stadium. Coordinates from the 2026 Highmark Stadium article; timezone and base location record from the public NFL stadium dataset.",
+    "source_checked_at": "2026-09-20",
+    "city": null,
+    "state": null,
+    "fbs_source_url": null
+  },
+  "policy": {
+    "policy_id": "venue_assumption_8mi_30min",
+    "trigger_radius_miles": 8.0,
+    "monitor_radii_miles": [
+      10.0,
+      15.0,
+      20.0
+    ],
+    "quiet_period_minutes": 30,
+    "warmup_exposure_minutes": 60,
+    "clearance_mode": "fixed_quiet_period",
+    "restart_overhead": {
+      "type": "distribution",
+      "minutes": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "weights": [
+        0.1,
+        0.4,
+        0.35,
+        0.15
+      ]
+    },
+    "verification": "venue_assumption",
+    "source_checked_at": "2026-09-20",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_NCAA_Division_I_FBS_football_stadiums",
+    "notes": "UNVERIFIED project baseline used only where no venue-specific public procedure was sourced: assume an 8-mile lightning trigger and 30-minute quiet period. This is not an official universal NFL or NCAA rule. NCAA safety guidance is venue-specific and is recorded separately; validate each venue procedure before operational use."
+  },
+  "weather": {
+    "venue_id": "venue_highmark_stadium",
+    "fetched_at": "2026-12-19T06:00:00Z",
+    "source": "SPC REFSCT thunder + NWS regional thunder proxy + HRRR point context",
+    "hazards": [
+      {
+        "offset_minutes": -90,
+        "probability": 0.0,
+        "source": "NWS regional thunder proxy",
+        "valid_at": "2026-12-19T23:50:00Z"
+      },
+      {
+        "offset_minutes": -85,
+        "probability": 0.0,
+        "source": "NWS regional thunder proxy",
+        "valid_at": "2026-12-19T23:55:00Z"
+      },
+      {
+        "offset_minutes": -80,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:00:00Z"
+      },
+      {
+        "offset_minutes": -75,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:05:00Z"
+      },
+      {
+        "offset_minutes": -70,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:10:00Z"
+      },
+      {
+        "offset_minutes": -65,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:15:00Z"
+      },
+      {
+        "offset_minutes": -60,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:20:00Z"
+      },
+      {
+        "offset_minutes": -55,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:25:00Z"
+      },
+      {
+        "offset_minutes": -50,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:30:00Z"
+      },
+      {
+        "offset_minutes": -45,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:35:00Z"
+      },
+      {
+        "offset_minutes": -40,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:40:00Z"
+      },
+      {
+        "offset_minutes": -35,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:45:00Z"
+      },
+      {
+        "offset_minutes": -30,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:50:00Z"
+      },
+      {
+        "offset_minutes": -25,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:55:00Z"
+      },
+      {
+        "offset_minutes": -20,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:00:00Z"
+      },
+      {
+        "offset_minutes": -15,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:05:00Z"
+      },
+      {
+        "offset_minutes": -10,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:10:00Z"
+      },
+      {
+        "offset_minutes": -5,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:15:00Z"
+      },
+      {
+        "offset_minutes": 0,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:20:00Z"
+      },
+      {
+        "offset_minutes": 5,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:25:00Z"
+      },
+      {
+        "offset_minutes": 10,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:30:00Z"
+      },
+      {
+        "offset_minutes": 15,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:35:00Z"
+      },
+      {
+        "offset_minutes": 20,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:40:00Z"
+      },
+      {
+        "offset_minutes": 25,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:45:00Z"
+      },
+      {
+        "offset_minutes": 30,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:50:00Z"
+      },
+      {
+        "offset_minutes": 35,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:55:00Z"
+      },
+      {
+        "offset_minutes": 40,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:00:00Z"
+      },
+      {
+        "offset_minutes": 45,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:05:00Z"
+      },
+      {
+        "offset_minutes": 50,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:10:00Z"
+      },
+      {
+        "offset_minutes": 55,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:15:00Z"
+      },
+      {
+        "offset_minutes": 60,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:20:00Z"
+      },
+      {
+        "offset_minutes": 65,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:25:00Z"
+      },
+      {
+        "offset_minutes": 70,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:30:00Z"
+      },
+      {
+        "offset_minutes": 75,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:35:00Z"
+      },
+      {
+        "offset_minutes": 80,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:40:00Z"
+      },
+      {
+        "offset_minutes": 85,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:45:00Z"
+      },
+      {
+        "offset_minutes": 90,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:50:00Z"
+      },
+      {
+        "offset_minutes": 95,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:55:00Z"
+      },
+      {
+        "offset_minutes": 100,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:00:00Z"
+      },
+      {
+        "offset_minutes": 105,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:05:00Z"
+      },
+      {
+        "offset_minutes": 110,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:10:00Z"
+      },
+      {
+        "offset_minutes": 115,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:15:00Z"
+      },
+      {
+        "offset_minutes": 120,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:20:00Z"
+      },
+      {
+        "offset_minutes": 125,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:25:00Z"
+      },
+      {
+        "offset_minutes": 130,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:30:00Z"
+      },
+      {
+        "offset_minutes": 135,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:35:00Z"
+      },
+      {
+        "offset_minutes": 140,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:40:00Z"
+      },
+      {
+        "offset_minutes": 145,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:45:00Z"
+      },
+      {
+        "offset_minutes": 150,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:50:00Z"
+      },
+      {
+        "offset_minutes": 155,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:55:00Z"
+      },
+      {
+        "offset_minutes": 160,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:00:00Z"
+      },
+      {
+        "offset_minutes": 165,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:05:00Z"
+      },
+      {
+        "offset_minutes": 170,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:10:00Z"
+      },
+      {
+        "offset_minutes": 175,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:15:00Z"
+      },
+      {
+        "offset_minutes": 180,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:20:00Z"
+      },
+      {
+        "offset_minutes": 185,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:25:00Z"
+      },
+      {
+        "offset_minutes": 190,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:30:00Z"
+      },
+      {
+        "offset_minutes": 195,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:35:00Z"
+      },
+      {
+        "offset_minutes": 200,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:40:00Z"
+      },
+      {
+        "offset_minutes": 205,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:45:00Z"
+      },
+      {
+        "offset_minutes": 210,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:50:00Z"
+      },
+      {
+        "offset_minutes": 215,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:55:00Z"
+      },
+      {
+        "offset_minutes": 220,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:00:00Z"
+      },
+      {
+        "offset_minutes": 225,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:05:00Z"
+      },
+      {
+        "offset_minutes": 230,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:10:00Z"
+      },
+      {
+        "offset_minutes": 235,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:15:00Z"
+      },
+      {
+        "offset_minutes": 240,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:20:00Z"
+      },
+      {
+        "offset_minutes": 245,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:25:00Z"
+      },
+      {
+        "offset_minutes": 250,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:30:00Z"
+      },
+      {
+        "offset_minutes": 255,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:35:00Z"
+      },
+      {
+        "offset_minutes": 260,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:40:00Z"
+      },
+      {
+        "offset_minutes": 265,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:45:00Z"
+      },
+      {
+        "offset_minutes": 270,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:50:00Z"
+      },
+      {
+        "offset_minutes": 275,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:55:00Z"
+      },
+      {
+        "offset_minutes": 280,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:00:00Z"
+      },
+      {
+        "offset_minutes": 285,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:05:00Z"
+      },
+      {
+        "offset_minutes": 290,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:10:00Z"
+      },
+      {
+        "offset_minutes": 295,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:15:00Z"
+      },
+      {
+        "offset_minutes": 300,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:20:00Z"
+      },
+      {
+        "offset_minutes": 305,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:25:00Z"
+      },
+      {
+        "offset_minutes": 310,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:30:00Z"
+      },
+      {
+        "offset_minutes": 315,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:35:00Z"
+      },
+      {
+        "offset_minutes": 320,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:40:00Z"
+      },
+      {
+        "offset_minutes": 325,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:45:00Z"
+      },
+      {
+        "offset_minutes": 330,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:50:00Z"
+      },
+      {
+        "offset_minutes": 335,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:55:00Z"
+      },
+      {
+        "offset_minutes": 340,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:00:00Z"
+      },
+      {
+        "offset_minutes": 345,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:05:00Z"
+      },
+      {
+        "offset_minutes": 350,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:10:00Z"
+      },
+      {
+        "offset_minutes": 355,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:15:00Z"
+      },
+      {
+        "offset_minutes": 360,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:20:00Z"
+      },
+      {
+        "offset_minutes": 365,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:25:00Z"
+      },
+      {
+        "offset_minutes": 370,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:30:00Z"
+      },
+      {
+        "offset_minutes": 375,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:35:00Z"
+      },
+      {
+        "offset_minutes": 380,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:40:00Z"
+      },
+      {
+        "offset_minutes": 385,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:45:00Z"
+      },
+      {
+        "offset_minutes": 390,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:50:00Z"
+      },
+      {
+        "offset_minutes": 395,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:55:00Z"
+      },
+      {
+        "offset_minutes": 400,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:00:00Z"
+      },
+      {
+        "offset_minutes": 405,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:05:00Z"
+      },
+      {
+        "offset_minutes": 410,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:10:00Z"
+      },
+      {
+        "offset_minutes": 415,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:15:00Z"
+      },
+      {
+        "offset_minutes": 420,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:20:00Z"
+      },
+      {
+        "offset_minutes": 425,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:25:00Z"
+      },
+      {
+        "offset_minutes": 430,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:30:00Z"
+      },
+      {
+        "offset_minutes": 435,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:35:00Z"
+      },
+      {
+        "offset_minutes": 440,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:40:00Z"
+      },
+      {
+        "offset_minutes": 445,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:45:00Z"
+      },
+      {
+        "offset_minutes": 450,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:50:00Z"
+      },
+      {
+        "offset_minutes": 455,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:55:00Z"
+      },
+      {
+        "offset_minutes": 460,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:00:00Z"
+      },
+      {
+        "offset_minutes": 465,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:05:00Z"
+      },
+      {
+        "offset_minutes": 470,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:10:00Z"
+      },
+      {
+        "offset_minutes": 475,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:15:00Z"
+      },
+      {
+        "offset_minutes": 480,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:20:00Z"
+      },
+      {
+        "offset_minutes": 485,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:25:00Z"
+      },
+      {
+        "offset_minutes": 490,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:30:00Z"
+      },
+      {
+        "offset_minutes": 495,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:35:00Z"
+      },
+      {
+        "offset_minutes": 500,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:40:00Z"
+      },
+      {
+        "offset_minutes": 505,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:45:00Z"
+      },
+      {
+        "offset_minutes": 510,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:50:00Z"
+      },
+      {
+        "offset_minutes": 515,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:55:00Z"
+      },
+      {
+        "offset_minutes": 520,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:00:00Z"
+      },
+      {
+        "offset_minutes": 525,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:05:00Z"
+      },
+      {
+        "offset_minutes": 530,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:10:00Z"
+      },
+      {
+        "offset_minutes": 535,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:15:00Z"
+      },
+      {
+        "offset_minutes": 540,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:20:00Z"
+      },
+      {
+        "offset_minutes": 545,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:25:00Z"
+      },
+      {
+        "offset_minutes": 550,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:30:00Z"
+      },
+      {
+        "offset_minutes": 555,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:35:00Z"
+      },
+      {
+        "offset_minutes": 560,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:40:00Z"
+      },
+      {
+        "offset_minutes": 565,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:45:00Z"
+      },
+      {
+        "offset_minutes": 570,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:50:00Z"
+      },
+      {
+        "offset_minutes": 575,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:55:00Z"
+      },
+      {
+        "offset_minutes": 580,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:00:00Z"
+      },
+      {
+        "offset_minutes": 585,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:05:00Z"
+      },
+      {
+        "offset_minutes": 590,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:10:00Z"
+      },
+      {
+        "offset_minutes": 595,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:15:00Z"
+      },
+      {
+        "offset_minutes": 600,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:20:00Z"
+      },
+      {
+        "offset_minutes": 605,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:25:00Z"
+      },
+      {
+        "offset_minutes": 610,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:30:00Z"
+      },
+      {
+        "offset_minutes": 615,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:35:00Z"
+      },
+      {
+        "offset_minutes": 620,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:40:00Z"
+      },
+      {
+        "offset_minutes": 625,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:45:00Z"
+      },
+      {
+        "offset_minutes": 630,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:50:00Z"
+      },
+      {
+        "offset_minutes": 635,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:55:00Z"
+      }
+    ],
+    "venue_features": {
+      "href_hourly": [
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T00:00:00+00:00",
+          "valid_end": "2026-12-20T01:00:00+00:00",
+          "forecast_hour": 19,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f019.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T01:00:00+00:00",
+          "valid_end": "2026-12-20T02:00:00+00:00",
+          "forecast_hour": 20,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f020.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T02:00:00+00:00",
+          "valid_end": "2026-12-20T03:00:00+00:00",
+          "forecast_hour": 21,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f021.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T03:00:00+00:00",
+          "valid_end": "2026-12-20T04:00:00+00:00",
+          "forecast_hour": 22,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f022.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T04:00:00+00:00",
+          "valid_end": "2026-12-20T05:00:00+00:00",
+          "forecast_hour": 23,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f023.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T05:00:00+00:00",
+          "valid_end": "2026-12-20T06:00:00+00:00",
+          "forecast_hour": 24,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f024.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T06:00:00+00:00",
+          "valid_end": "2026-12-20T07:00:00+00:00",
+          "forecast_hour": 25,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f025.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T07:00:00+00:00",
+          "valid_end": "2026-12-20T08:00:00+00:00",
+          "forecast_hour": 26,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f026.grib2"
+        },
+        {
+          "probability": 0.0,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T08:00:00+00:00",
+          "valid_end": "2026-12-20T09:00:00+00:00",
+          "forecast_hour": 27,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f027.grib2"
+        },
+        {
+          "probability": 0.01,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T09:00:00+00:00",
+          "valid_end": "2026-12-20T10:00:00+00:00",
+          "forecast_hour": 28,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f028.grib2"
+        },
+        {
+          "probability": 0.01,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T10:00:00+00:00",
+          "valid_end": "2026-12-20T11:00:00+00:00",
+          "forecast_hour": 29,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f029.grib2"
+        },
+        {
+          "probability": 0.01,
+          "issued_at": "2026-12-19T06:00:00+00:00",
+          "valid_start": "2026-12-20T11:00:00+00:00",
+          "valid_end": "2026-12-20T12:00:00+00:00",
+          "forecast_hour": 30,
+          "latitude": 42.7730556,
+          "longitude": -78.7922222,
+          "grid_latitude": 42.778690858698134,
+          "grid_longitude": -78.88823231310892,
+          "grid_distance_km": 7.861529770077812,
+          "source_url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/spc_post/prod/spc_post.20261219/refsct/spc_post.t06z.refsct_1hr.f030.grib2"
+        }
+      ],
+      "nws_alerts": {
+        "status": "ok",
+        "fetched_at": "2026-12-19T14:29:53.435049Z",
+        "freshness_seconds": 0,
+        "source_url": "https://api.weather.gov/alerts/active?event=Severe+Thunderstorm+Warning",
+        "has_active_warning": false,
+        "notes": [],
+        "alerts": []
+      },
+      "hrrr_point": {
+        "latitude": 42.7730556,
+        "longitude": -78.7922222,
+        "grid_latitude": 42.764853254888294,
+        "grid_longitude": -78.79918765190632,
+        "grid_distance_km": 1.0748084577642019,
+        "issued_at": "2026-12-19T12:00:00Z",
+        "valid_at": "2026-12-20T01:00:00Z",
+        "forecast_hour": 13,
+        "reflectivity_dbz": -10.0,
+        "precipitation_rate_kg_m2_s": 0.0,
+        "cape_j_kg": 0.0,
+        "u_wind_10m_ms": -0.46114349365234375,
+        "v_wind_10m_ms": 1.7633342742919922,
+        "wind_speed_10m_ms": 1.8226357520444825,
+        "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261219/conus/hrrr.t12z.wrfsfcf13.grib2",
+        "field_source_urls": {
+          "reflectivity": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261219/conus/hrrr.t12z.wrfsfcf13.grib2#bytes=0-630663",
+          "precipitation": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261219/conus/hrrr.t12z.wrfsfcf13.grib2#bytes=64409028-64517612",
+          "cape": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261219/conus/hrrr.t12z.wrfsfcf13.grib2#bytes=79995673-80267576",
+          "u_wind": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261219/conus/hrrr.t12z.wrfsfcf13.grib2#bytes=55342900-57724514",
+          "v_wind": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261219/conus/hrrr.t12z.wrfsfcf13.grib2#bytes=57724515-60106129"
+        }
+      },
+      "glm_observation": null
+    },
+    "missing_sources": [],
+    "notes": [
+      "NWS thunder probability is a regional forecast proxy; it is not calibrated to venue policy radii."
+    ]
+  },
+  "pregame": {
+    "delay_probability": 0.0,
+    "kickoff_delay_probability": 0.0,
+    "in_game_delay_probability": 0.0,
+    "multiple_delay_probability": 0.0,
+    "expected_delay_minutes": 0.0,
+    "hourly_delay_hazard": [
+      {
+        "offset_minutes": -90,
+        "probability": 0.0,
+        "source": "NWS regional thunder proxy",
+        "valid_at": "2026-12-19T23:50:00Z"
+      },
+      {
+        "offset_minutes": -85,
+        "probability": 0.0,
+        "source": "NWS regional thunder proxy",
+        "valid_at": "2026-12-19T23:55:00Z"
+      },
+      {
+        "offset_minutes": -80,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:00:00Z"
+      },
+      {
+        "offset_minutes": -75,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:05:00Z"
+      },
+      {
+        "offset_minutes": -70,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:10:00Z"
+      },
+      {
+        "offset_minutes": -65,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:15:00Z"
+      },
+      {
+        "offset_minutes": -60,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:20:00Z"
+      },
+      {
+        "offset_minutes": -55,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:25:00Z"
+      },
+      {
+        "offset_minutes": -50,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:30:00Z"
+      },
+      {
+        "offset_minutes": -45,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:35:00Z"
+      },
+      {
+        "offset_minutes": -40,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:40:00Z"
+      },
+      {
+        "offset_minutes": -35,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:45:00Z"
+      },
+      {
+        "offset_minutes": -30,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:50:00Z"
+      },
+      {
+        "offset_minutes": -25,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T00:55:00Z"
+      },
+      {
+        "offset_minutes": -20,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:00:00Z"
+      },
+      {
+        "offset_minutes": -15,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:05:00Z"
+      },
+      {
+        "offset_minutes": -10,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:10:00Z"
+      },
+      {
+        "offset_minutes": -5,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:15:00Z"
+      },
+      {
+        "offset_minutes": 0,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:20:00Z"
+      },
+      {
+        "offset_minutes": 5,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:25:00Z"
+      },
+      {
+        "offset_minutes": 10,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:30:00Z"
+      },
+      {
+        "offset_minutes": 15,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:35:00Z"
+      },
+      {
+        "offset_minutes": 20,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:40:00Z"
+      },
+      {
+        "offset_minutes": 25,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:45:00Z"
+      },
+      {
+        "offset_minutes": 30,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:50:00Z"
+      },
+      {
+        "offset_minutes": 35,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T01:55:00Z"
+      },
+      {
+        "offset_minutes": 40,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:00:00Z"
+      },
+      {
+        "offset_minutes": 45,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:05:00Z"
+      },
+      {
+        "offset_minutes": 50,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:10:00Z"
+      },
+      {
+        "offset_minutes": 55,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:15:00Z"
+      },
+      {
+        "offset_minutes": 60,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:20:00Z"
+      },
+      {
+        "offset_minutes": 65,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:25:00Z"
+      },
+      {
+        "offset_minutes": 70,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:30:00Z"
+      },
+      {
+        "offset_minutes": 75,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:35:00Z"
+      },
+      {
+        "offset_minutes": 80,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:40:00Z"
+      },
+      {
+        "offset_minutes": 85,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:45:00Z"
+      },
+      {
+        "offset_minutes": 90,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:50:00Z"
+      },
+      {
+        "offset_minutes": 95,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T02:55:00Z"
+      },
+      {
+        "offset_minutes": 100,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:00:00Z"
+      },
+      {
+        "offset_minutes": 105,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:05:00Z"
+      },
+      {
+        "offset_minutes": 110,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:10:00Z"
+      },
+      {
+        "offset_minutes": 115,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:15:00Z"
+      },
+      {
+        "offset_minutes": 120,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:20:00Z"
+      },
+      {
+        "offset_minutes": 125,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:25:00Z"
+      },
+      {
+        "offset_minutes": 130,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:30:00Z"
+      },
+      {
+        "offset_minutes": 135,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:35:00Z"
+      },
+      {
+        "offset_minutes": 140,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:40:00Z"
+      },
+      {
+        "offset_minutes": 145,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:45:00Z"
+      },
+      {
+        "offset_minutes": 150,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:50:00Z"
+      },
+      {
+        "offset_minutes": 155,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T03:55:00Z"
+      },
+      {
+        "offset_minutes": 160,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:00:00Z"
+      },
+      {
+        "offset_minutes": 165,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:05:00Z"
+      },
+      {
+        "offset_minutes": 170,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:10:00Z"
+      },
+      {
+        "offset_minutes": 175,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:15:00Z"
+      },
+      {
+        "offset_minutes": 180,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:20:00Z"
+      },
+      {
+        "offset_minutes": 185,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:25:00Z"
+      },
+      {
+        "offset_minutes": 190,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:30:00Z"
+      },
+      {
+        "offset_minutes": 195,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:35:00Z"
+      },
+      {
+        "offset_minutes": 200,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:40:00Z"
+      },
+      {
+        "offset_minutes": 205,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:45:00Z"
+      },
+      {
+        "offset_minutes": 210,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:50:00Z"
+      },
+      {
+        "offset_minutes": 215,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T04:55:00Z"
+      },
+      {
+        "offset_minutes": 220,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:00:00Z"
+      },
+      {
+        "offset_minutes": 225,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:05:00Z"
+      },
+      {
+        "offset_minutes": 230,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:10:00Z"
+      },
+      {
+        "offset_minutes": 235,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:15:00Z"
+      },
+      {
+        "offset_minutes": 240,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:20:00Z"
+      },
+      {
+        "offset_minutes": 245,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:25:00Z"
+      },
+      {
+        "offset_minutes": 250,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:30:00Z"
+      },
+      {
+        "offset_minutes": 255,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:35:00Z"
+      },
+      {
+        "offset_minutes": 260,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:40:00Z"
+      },
+      {
+        "offset_minutes": 265,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:45:00Z"
+      },
+      {
+        "offset_minutes": 270,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:50:00Z"
+      },
+      {
+        "offset_minutes": 275,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T05:55:00Z"
+      },
+      {
+        "offset_minutes": 280,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:00:00Z"
+      },
+      {
+        "offset_minutes": 285,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:05:00Z"
+      },
+      {
+        "offset_minutes": 290,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:10:00Z"
+      },
+      {
+        "offset_minutes": 295,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:15:00Z"
+      },
+      {
+        "offset_minutes": 300,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:20:00Z"
+      },
+      {
+        "offset_minutes": 305,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:25:00Z"
+      },
+      {
+        "offset_minutes": 310,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:30:00Z"
+      },
+      {
+        "offset_minutes": 315,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:35:00Z"
+      },
+      {
+        "offset_minutes": 320,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:40:00Z"
+      },
+      {
+        "offset_minutes": 325,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:45:00Z"
+      },
+      {
+        "offset_minutes": 330,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:50:00Z"
+      },
+      {
+        "offset_minutes": 335,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T06:55:00Z"
+      },
+      {
+        "offset_minutes": 340,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:00:00Z"
+      },
+      {
+        "offset_minutes": 345,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:05:00Z"
+      },
+      {
+        "offset_minutes": 350,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:10:00Z"
+      },
+      {
+        "offset_minutes": 355,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:15:00Z"
+      },
+      {
+        "offset_minutes": 360,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:20:00Z"
+      },
+      {
+        "offset_minutes": 365,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:25:00Z"
+      },
+      {
+        "offset_minutes": 370,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:30:00Z"
+      },
+      {
+        "offset_minutes": 375,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:35:00Z"
+      },
+      {
+        "offset_minutes": 380,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:40:00Z"
+      },
+      {
+        "offset_minutes": 385,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:45:00Z"
+      },
+      {
+        "offset_minutes": 390,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:50:00Z"
+      },
+      {
+        "offset_minutes": 395,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T07:55:00Z"
+      },
+      {
+        "offset_minutes": 400,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:00:00Z"
+      },
+      {
+        "offset_minutes": 405,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:05:00Z"
+      },
+      {
+        "offset_minutes": 410,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:10:00Z"
+      },
+      {
+        "offset_minutes": 415,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:15:00Z"
+      },
+      {
+        "offset_minutes": 420,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:20:00Z"
+      },
+      {
+        "offset_minutes": 425,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:25:00Z"
+      },
+      {
+        "offset_minutes": 430,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:30:00Z"
+      },
+      {
+        "offset_minutes": 435,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:35:00Z"
+      },
+      {
+        "offset_minutes": 440,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:40:00Z"
+      },
+      {
+        "offset_minutes": 445,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:45:00Z"
+      },
+      {
+        "offset_minutes": 450,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:50:00Z"
+      },
+      {
+        "offset_minutes": 455,
+        "probability": 0.0,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T08:55:00Z"
+      },
+      {
+        "offset_minutes": 460,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:00:00Z"
+      },
+      {
+        "offset_minutes": 465,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:05:00Z"
+      },
+      {
+        "offset_minutes": 470,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:10:00Z"
+      },
+      {
+        "offset_minutes": 475,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:15:00Z"
+      },
+      {
+        "offset_minutes": 480,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:20:00Z"
+      },
+      {
+        "offset_minutes": 485,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:25:00Z"
+      },
+      {
+        "offset_minutes": 490,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:30:00Z"
+      },
+      {
+        "offset_minutes": 495,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:35:00Z"
+      },
+      {
+        "offset_minutes": 500,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:40:00Z"
+      },
+      {
+        "offset_minutes": 505,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:45:00Z"
+      },
+      {
+        "offset_minutes": 510,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:50:00Z"
+      },
+      {
+        "offset_minutes": 515,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T09:55:00Z"
+      },
+      {
+        "offset_minutes": 520,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:00:00Z"
+      },
+      {
+        "offset_minutes": 525,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:05:00Z"
+      },
+      {
+        "offset_minutes": 530,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:10:00Z"
+      },
+      {
+        "offset_minutes": 535,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:15:00Z"
+      },
+      {
+        "offset_minutes": 540,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:20:00Z"
+      },
+      {
+        "offset_minutes": 545,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:25:00Z"
+      },
+      {
+        "offset_minutes": 550,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:30:00Z"
+      },
+      {
+        "offset_minutes": 555,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:35:00Z"
+      },
+      {
+        "offset_minutes": 560,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:40:00Z"
+      },
+      {
+        "offset_minutes": 565,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:45:00Z"
+      },
+      {
+        "offset_minutes": 570,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:50:00Z"
+      },
+      {
+        "offset_minutes": 575,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T10:55:00Z"
+      },
+      {
+        "offset_minutes": 580,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:00:00Z"
+      },
+      {
+        "offset_minutes": 585,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:05:00Z"
+      },
+      {
+        "offset_minutes": 590,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:10:00Z"
+      },
+      {
+        "offset_minutes": 595,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:15:00Z"
+      },
+      {
+        "offset_minutes": 600,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:20:00Z"
+      },
+      {
+        "offset_minutes": 605,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:25:00Z"
+      },
+      {
+        "offset_minutes": 610,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:30:00Z"
+      },
+      {
+        "offset_minutes": 615,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:35:00Z"
+      },
+      {
+        "offset_minutes": 620,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:40:00Z"
+      },
+      {
+        "offset_minutes": 625,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:45:00Z"
+      },
+      {
+        "offset_minutes": 630,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:50:00Z"
+      },
+      {
+        "offset_minutes": 635,
+        "probability": 0.0008371773591205889,
+        "source": "SPC REFSCT",
+        "valid_at": "2026-12-20T11:55:00Z"
+      }
+    ],
+    "simulation_count": 20000
+  },
+  "delay": {
+    "active": false,
+    "officially_confirmed": false,
+    "model_delay_active": false,
+    "last_qualifying_event_at": null,
+    "earliest_weather_clear_at": null,
+    "weather_clear_cdf": [],
+    "resume_cdf": [],
+    "resume_p50": null,
+    "resume_p75": null,
+    "resume_p90": null,
+    "probability_additional_minutes": {},
+    "holds": [],
+    "source": "policy simulation",
+    "notes": []
+  },
+  "quality": {
+    "weather_data_age_seconds": 30598,
+    "sports_data_age_seconds": 0,
+    "policy_verification": "venue_assumption",
+    "forecast_lead_minutes": 650,
+    "forecast_scope": "regional_proxy",
+    "missing_sources": [],
+    "degraded": true,
+    "status": "experimental REFSCT/MRMS/NWS weather-delay model",
+    "message": "REFSCT/NWS thunder probabilities are regional proxies. Local MRMS lightning grids are unavailable; displayed venue-delay odds are experimental and uncalibrated."
+  }
+}
