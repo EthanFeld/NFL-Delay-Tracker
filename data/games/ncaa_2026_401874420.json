@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-26T10:17:42.149710+00:00",
+  "model_version": "engineering-baseline-0.2.4",
+  "game": {
+    "game_id": "ncaa_2026_401874420",
+    "league": "NCAA",
+    "season": 2026,
+    "home_team": "Central Michigan Chippewas",
+    "away_team": "Marshall Thundering Herd",
+    "venue_id": "venue_hancock_whitney_stadium",
+    "venue_name": "Hancock Whitney Stadium",
+    "venue_city": "Mobile",
+    "neutral_site": true,
+    "kickoff_utc": "2026-12-26T22:30:00Z",
+    "status": "scheduled",
+    "status_source": "ESPN public scoreboard; unofficial",
+    "official_delay_active": false,
+    "model_delay_active": false,
+    "delay_started_at": null,
+    "official_resume_at": null,
+    "delay_source_note": null,
+    "home_score": 0,
+    "away_score": 0,
+    "period": 0,
+    "clock": "0:00"
+  },
+  "venue": {
+    "venue_id": "venue_hancock_whitney_stadium",
+    "name": "Hancock Whitney Stadium",
+    "latitude": 30.696904,
+    "longitude": -88.192013,
+    "timezone": "America/Chicago",
+    "roof_type": "outdoor",
+    "roof_weather_protection": false,
+    "policy_id": "venue_assumption_8mi_30min",
+    "league": "NCAA",
+    "leagues": [
+      "NCAA"
+    ],
+    "home_teams": [
+      "South Alabama",
+      "South Alabama Jaguars"
+    ],
+    "aliases": [],
+    "source_url": "https://en.wikipedia.org/wiki/List_of_NCAA_Division_I_FBS_football_stadiums",
+    "coordinate_source_url": "https://en.wikipedia.org/wiki/Hancock_Whitney_Stadium",
+    "roof_source_url": "https://en.wikipedia.org/wiki/List_of_NCAA_Division_I_FBS_football_stadiums",
+    "source_note": "Current stadium name and team assignment from the public FBS stadium list. South Alabama moved from Ladd-Peebles Stadium to Hancock Whitney Stadium in 2020; coordinates from the current stadium article. No venue-specific lightning procedure was verified.",
+    "source_checked_at": "2026-09-20",
+    "city": null,
+    "state": null,
+    "fbs_source_url": null
+  },
+  "policy": {
+    "policy_id": "venue_assumption_8mi_30min",
+    "trigger_radius_miles": 8.0,
+    "monitor_radii_miles": [
+      10.0,
+      15.0,
+      20.0
+    ],
+    "quiet_period_minutes": 30,
+    "warmup_exposure_minutes": 60,
+    "clearance_mode": "fixed_quiet_period",
+    "restart_overhead": {
+      "type": "distribution",
+      "minutes": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "weights": [
+        0.1,
+        0.4,
+        0.35,
+        0.15
+      ]
+    },
+    "verification": "venue_assumption",
+    "source_checked_at": "2026-09-20",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_NCAA_Division_I_FBS_football_stadiums",
+    "notes": "UNVERIFIED project baseline used only where no venue-specific public procedure was sourced: assume an 8-mile lightning trigger and 30-minute quiet period. This is not an official universal NFL or NCAA rule. NCAA safety guidance is venue-specific and is recorded separately; validate each venue procedure before operational use."
+  },
+  "weather": {
+    "venue_id": "venue_hancock_whitney_stadium",
+    "fetched_at": "2026-12-26T10:16:10.088771+00:00",
+    "source": "NWS severe thunderstorm warning feed",
+    "hazards": [],
+    "venue_features": {
+      "nws_alerts": {
+        "status": "ok",
+        "fetched_at": "2026-12-26T10:16:10.088771Z",
+        "freshness_seconds": 0,
+        "source_url": "https://api.weather.gov/alerts/active?event=Severe+Thunderstorm+Warning",
+        "has_active_warning": false,
+        "notes": [],
+        "alerts": []
+      },
+      "hrrr_point": {
+        "latitude": 30.696904,
+        "longitude": -88.192013,
+        "grid_latitude": 30.693780708202137,
+        "grid_longitude": -88.19275241649723,
+        "grid_distance_km": 0.3544302002609677,
+        "issued_at": "2026-12-26T09:00:00Z",
+        "valid_at": "2026-12-26T22:00:00Z",
+        "forecast_hour": 13,
+        "reflectivity_dbz": -10.0,
+        "precipitation_rate_kg_m2_s": 0.0,
+        "cape_j_kg": 0.0,
+        "u_wind_10m_ms": -3.279590606689453,
+        "v_wind_10m_ms": 0.7290668487548828,
+        "wind_speed_10m_ms": 3.3596507284893575,
+        "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261226/conus/hrrr.t09z.wrfsfcf13.grib2",
+        "field_source_urls": {
+          "reflectivity": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261226/conus/hrrr.t09z.wrfsfcf13.grib2#bytes=0-676473",
+          "precipitation": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261226/conus/hrrr.t09z.wrfsfcf13.grib2#bytes=64688384-64765868",
+          "cape": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261226/conus/hrrr.t09z.wrfsfcf13.grib2#bytes=80799496-81074194",
+          "u_wind": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261226/conus/hrrr.t09z.wrfsfcf13.grib2#bytes=55792684-58174298",
+          "v_wind": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261226/conus/hrrr.t09z.wrfsfcf13.grib2#bytes=58174299-60555913"
+        }
+      },
+      "glm_observation": null
+    },
+    "missing_sources": [
+      "Weather forecast probability inputs"
+    ],
+    "notes": []
+  },
+  "pregame": null,
+  "delay": {
+    "active": false,
+    "officially_confirmed": false,
+    "model_delay_active": false,
+    "resume_cdf": [],
+    "notes": [
+      "Thunder inputs do not cover the full game exposure as clear. A zero delay probability cannot be confirmed."
+    ]
+  },
+  "quality": {
+    "weather_data_age_seconds": null,
+    "sports_data_age_seconds": 0,
+    "policy_verification": "venue_assumption",
+    "forecast_scope": "weather_unavailable",
+    "missing_sources": [
+      "SPC REFSCT thunder probabilities",
+      "NWS probability of thunder",
+      "MRMS lightning observations"
+    ],
+    "degraded": true,
+    "status": "unavailable",
+    "message": "Thunder inputs do not cover the full game exposure as clear. A zero delay probability cannot be confirmed."
+  }
+}
