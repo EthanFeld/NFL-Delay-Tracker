@@ -1,0 +1,110 @@
+{
+  "version": "20270102T205555Z",
+  "generated_at": "2027-01-02T20:55:55.043229Z",
+  "sources": {
+    "nfl_scoreboard": {
+      "status": "ok",
+      "updated_at": "2027-01-02T20:51:55.921978+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "college_scoreboard": {
+      "status": "ok",
+      "updated_at": "2027-01-02T20:51:56.552531+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "nfl_schedule": {
+      "status": "ok",
+      "updated_at": "2027-01-02T20:51:55.921978+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "college_schedule": {
+      "status": "ok",
+      "updated_at": "2027-01-02T20:51:56.552531+00:00",
+      "message": "Public scoreboard; unofficial source"
+    },
+    "nws_forecast": {
+      "status": "partial",
+      "updated_at": "2027-01-02T01:21:58+00:00",
+      "age_seconds": 70329,
+      "age_minutes": 1172.15,
+      "freshness_limit_minutes": 720,
+      "venues_considered": 19,
+      "venue_status": {
+        "ok": 17,
+        "degraded": 0,
+        "stale": 2,
+        "error": 0
+      },
+      "message": "NWS probabilityOfThunder regional proxy; not venue-radius observations. Venue results: 17 current, 0 empty, 2 stale, 0 errors."
+    },
+    "nws_alerts": {
+      "status": "ok",
+      "updated_at": "2027-01-02T20:51:57.457477+00:00",
+      "url": "https://api.weather.gov/alerts/active?event=Severe+Thunderstorm+Warning",
+      "venues_checked": 158,
+      "venue_alert_matches": 0,
+      "venues_with_active_warnings": 0,
+      "message": "Official NWS severe thunderstorm warning feed; polygons matched to venues"
+    },
+    "mrms_lightning": {
+      "status": "no_venue_data",
+      "updated_at": "2027-01-02T20:52:00+00:00",
+      "url": "https://mrms.ncep.noaa.gov/2D/LightningProbabilityNext30min/MRMS_LightningProbabilityNext30min.latest.grib2.gz",
+      "message": "Venue grids: 0 complete, 0 partial, 6 without coverage, 0 stale. MRMS is a regional public proxy, not the venue operational sensor.",
+      "venue_coverage": {
+        "covered": 0,
+        "partial": 0,
+        "no_coverage": 6,
+        "stale": 0
+      }
+    },
+    "mrms_storm_motion": {
+      "status": "not_requested",
+      "updated_at": "2027-01-02T20:53:28.015205+00:00",
+      "url": null,
+      "message": "Reflectivity tracking is sampled only during active games or holds."
+    },
+    "href_calibrated_thunder": {
+      "status": "partial",
+      "updated_at": "2027-01-02T18:00:00+00:00",
+      "product": "REFSCT",
+      "retrieved_at": "2027-01-02T20:55:55.043202+00:00",
+      "age_seconds": 10555,
+      "age_minutes": 175.91666666666666,
+      "freshness_limit_minutes": 1080,
+      "venues_considered": 19,
+      "venue_coverage": {
+        "covered": 18,
+        "partial": 0,
+        "no_coverage": 1
+      },
+      "message": "SPC REFSCT calibrated one-hour regional thunder probability; grid probabilities do not represent venue policy outcomes."
+    },
+    "open_meteo_ifs_ensemble": {
+      "status": "not_requested",
+      "updated_at": null
+    },
+    "hrrr": {
+      "status": "ok",
+      "updated_at": "2027-01-02T18:00:00+00:00",
+      "retrieved_at": "2027-01-02T20:55:55.043216+00:00",
+      "age_seconds": 10555,
+      "age_minutes": 175.91666666666666,
+      "freshness_limit_minutes": 720,
+      "games_considered": 18,
+      "games_with_data": 18,
+      "message": "HRRR nearest-grid reflectivity, rain rate, CAPE and wind; supporting context only."
+    },
+    "glm": {
+      "status": "ok",
+      "updated_at": "2027-01-02T20:51:40+00:00",
+      "retrieved_at": "2027-01-02T20:55:55.043226+00:00",
+      "age_seconds": 255,
+      "freshness_limit_minutes": 30,
+      "games_considered": 6,
+      "games_with_data": 6,
+      "message": "GOES GLM total-flash observations; satellite proxy, not a venue sensor."
+    }
+  },
+  "game_index_url": "games/index.json"
+}

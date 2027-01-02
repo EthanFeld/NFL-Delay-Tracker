@@ -1,0 +1,170 @@
+{
+  "generated_at": "2027-01-02T20:53:43.952735+00:00",
+  "model_version": "engineering-baseline-0.2.4",
+  "game": {
+    "game_id": "nfl_2026_401873160",
+    "league": "NFL",
+    "season": 2026,
+    "home_team": "Jacksonville Jaguars",
+    "away_team": "Washington Commanders",
+    "venue_id": "venue_everbank_stadium",
+    "venue_name": "EverBank Stadium",
+    "venue_city": "Jacksonville",
+    "neutral_site": false,
+    "kickoff_utc": "2027-01-02T21:30:00Z",
+    "status": "scheduled",
+    "status_source": "ESPN public scoreboard; unofficial",
+    "official_delay_active": false,
+    "model_delay_active": false,
+    "delay_started_at": null,
+    "official_resume_at": null,
+    "delay_source_note": null,
+    "home_score": 0,
+    "away_score": 0,
+    "period": 0,
+    "clock": "0:00"
+  },
+  "venue": {
+    "venue_id": "venue_everbank_stadium",
+    "name": "EverBank Stadium",
+    "latitude": 30.3239164,
+    "longitude": -81.6373486,
+    "timezone": "America/New_York",
+    "roof_type": "outdoor",
+    "roof_weather_protection": false,
+    "policy_id": "venue_assumption_8mi_30min",
+    "league": "NFL",
+    "leagues": [
+      "NFL"
+    ],
+    "home_teams": [
+      "Jacksonville Jaguars",
+      "JAX"
+    ],
+    "aliases": [
+      "TIAA Bank Field",
+      "EverBank Field"
+    ],
+    "source_url": "https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums",
+    "coordinate_source_url": "https://github.com/greerreNFL/Stadiums/blob/main/data/stadiums.csv",
+    "roof_source_url": "https://en.wikipedia.org/wiki/List_of_current_NFL_stadiums",
+    "source_note": "Coordinates and IANA timezone from the public Greerre NFL stadium dataset; current NFL venue names, team assignments and roof classifications checked against the current NFL stadium list. Retractable and partial roofs are conservatively treated as weather-exposed because game-time roof state is not included.",
+    "source_checked_at": "2026-09-20",
+    "city": null,
+    "state": null,
+    "fbs_source_url": null
+  },
+  "policy": {
+    "policy_id": "venue_assumption_8mi_30min",
+    "trigger_radius_miles": 8.0,
+    "monitor_radii_miles": [
+      10.0,
+      15.0,
+      20.0
+    ],
+    "quiet_period_minutes": 30,
+    "warmup_exposure_minutes": 60,
+    "clearance_mode": "fixed_quiet_period",
+    "restart_overhead": {
+      "type": "distribution",
+      "minutes": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "weights": [
+        0.1,
+        0.4,
+        0.35,
+        0.15
+      ]
+    },
+    "verification": "venue_assumption",
+    "source_checked_at": "2026-09-20",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_NCAA_Division_I_FBS_football_stadiums",
+    "notes": "UNVERIFIED project baseline used only where no venue-specific public procedure was sourced: assume an 8-mile lightning trigger and 30-minute quiet period. This is not an official universal NFL or NCAA rule. NCAA safety guidance is venue-specific and is recorded separately; validate each venue procedure before operational use."
+  },
+  "weather": {
+    "venue_id": "venue_everbank_stadium",
+    "fetched_at": "2027-01-02T20:51:57.457477+00:00",
+    "source": "NWS severe thunderstorm warning feed",
+    "hazards": [],
+    "venue_features": {
+      "nws_alerts": {
+        "status": "ok",
+        "fetched_at": "2027-01-02T20:51:57.457477Z",
+        "freshness_seconds": 0,
+        "source_url": "https://api.weather.gov/alerts/active?event=Severe+Thunderstorm+Warning",
+        "has_active_warning": false,
+        "notes": [],
+        "alerts": []
+      },
+      "hrrr_point": {
+        "latitude": 30.3239164,
+        "longitude": -81.6373486,
+        "grid_latitude": 30.32222563121038,
+        "grid_longitude": -81.64378517816124,
+        "grid_distance_km": 0.6457957186595717,
+        "issued_at": "2027-01-02T19:00:00Z",
+        "valid_at": "2027-01-02T21:00:00Z",
+        "forecast_hour": 2,
+        "reflectivity_dbz": -10.0,
+        "precipitation_rate_kg_m2_s": 0.0,
+        "cape_j_kg": 0.0,
+        "u_wind_10m_ms": 2.077277183532715,
+        "v_wind_10m_ms": 0.7373313903808594,
+        "wind_speed_10m_ms": 2.2042545398539115,
+        "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20270102/conus/hrrr.t19z.wrfsfcf02.grib2",
+        "field_source_urls": {
+          "reflectivity": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20270102/conus/hrrr.t19z.wrfsfcf02.grib2#bytes=0-487730",
+          "precipitation": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20270102/conus/hrrr.t19z.wrfsfcf02.grib2#bytes=62582660-62667779",
+          "cape": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20270102/conus/hrrr.t19z.wrfsfcf02.grib2#bytes=78299410-78761705",
+          "u_wind": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20270102/conus/hrrr.t19z.wrfsfcf02.grib2#bytes=53902543-56284157",
+          "v_wind": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20270102/conus/hrrr.t19z.wrfsfcf02.grib2#bytes=56284158-58665772"
+        }
+      },
+      "glm_observation": {
+        "satellite": "GOES-19",
+        "latitude": 30.3239164,
+        "longitude": -81.6373486,
+        "radius_miles": 8.0,
+        "flash_count": 0,
+        "duration_seconds": 20.0,
+        "flash_rate_per_minute": 0.0,
+        "flash_density_per_km2_min": 0.0,
+        "valid_start": "2027-01-02T20:51:20Z",
+        "valid_end": "2027-01-02T20:51:40Z",
+        "source_url": "https://noaa-goes19.s3.amazonaws.com/GLM-L2-LCFA/2027/002/20/OR_GLM-L2-LCFA_G19_s20270022051200_e20270022051400_c20270022051418.nc"
+      }
+    },
+    "missing_sources": [
+      "Weather forecast probability inputs"
+    ],
+    "notes": []
+  },
+  "pregame": null,
+  "delay": {
+    "active": false,
+    "officially_confirmed": false,
+    "model_delay_active": false,
+    "resume_cdf": [],
+    "notes": [
+      "Thunder inputs do not cover the full game exposure as clear. A zero delay probability cannot be confirmed."
+    ]
+  },
+  "quality": {
+    "weather_data_age_seconds": null,
+    "sports_data_age_seconds": 0,
+    "policy_verification": "venue_assumption",
+    "forecast_scope": "weather_unavailable",
+    "missing_sources": [
+      "SPC REFSCT thunder probabilities",
+      "NWS probability of thunder",
+      "MRMS lightning observations"
+    ],
+    "degraded": true,
+    "status": "unavailable",
+    "message": "Thunder inputs do not cover the full game exposure as clear. A zero delay probability cannot be confirmed."
+  }
+}
